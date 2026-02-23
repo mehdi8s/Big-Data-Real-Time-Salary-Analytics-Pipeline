@@ -1,0 +1,7 @@
+kafka-python==2.0.2
+pyspark==3.5.0
+pymysql==1.1.0
+flask==3.0.0
+pandas==2.1.4
+python-dotenv==1.0.0
+
